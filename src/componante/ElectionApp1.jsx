@@ -121,7 +121,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 639,
+      totalVotes: 0,
       files: [
         { name: "PV_Mimboman_Page1.jpg", size: 2456789, type: "image/jpeg" },
         { name: "PV_Mimboman_Page2.jpg", size: 2234567, type: "image/jpeg" },
@@ -149,7 +149,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 860,
+      totalVotes: 0,
       files: [
         { name: "PV_Deido_Complet.jpg", size: 3456789, type: "image/jpeg" },
       ],
@@ -176,7 +176,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 773,
+      totalVotes: 0,
       files: [
         { name: "PV_Bafoussam_Bureau1.jpg", size: 2789456, type: "image/jpeg" },
         {
@@ -208,7 +208,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 659,
+      totalVotes: 0,
       files: [{ name: "PV_BiyemAssi.jpg", size: 3123456, type: "image/jpeg" }],
       timestamp: "14/10/2025 17:10",
       submittedBy: "Observateur - Sophie ATANGANA",
@@ -233,7 +233,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 803,
+      totalVotes: 0,
       files: [
         { name: "PV_Garoua_Principal.jpg", size: 2654321, type: "image/jpeg" },
       ],
@@ -260,7 +260,7 @@ const ElectionApp1 = () => {
         11: 0,
         12: 0,
       },
-      totalVotes: 750,
+      totalVotes: 0,
       files: [{ name: "PV_Buea_GHS.jpg", size: 2987654, type: "image/jpeg" }],
       timestamp: "14/10/2025 18:30",
       submittedBy: "Observateur - John TANYI",
@@ -418,7 +418,9 @@ const ElectionApp1 = () => {
                   <p className="text-green-100 text-sm mb-1 font-semibold">
                     Bureaux de Vote
                   </p>
-                  <p className="text-4xl font-bold">{totalStations}</p>
+                  {/* <p className="text-4xl font-bold">{totalStations}</p>
+                   */}
+                  <p className="text-4xl font-bold">0</p>
                 </div>
                 <div className="bg-white bg-opacity-20 p-4 rounded-full">
                   <MapPin size={36} />
@@ -432,7 +434,8 @@ const ElectionApp1 = () => {
                   <p className="text-purple-100 text-sm mb-1 font-semibold">
                     PV Collectés
                   </p>
-                  <p className="text-4xl font-bold">{totalPVs}</p>
+                  {/* <p className="text-4xl font-bold">{totalPVs}</p> */}
+                  <p className="text-4xl font-bold">0</p>
                 </div>
                 <div className="bg-white bg-opacity-20 p-4 rounded-full">
                   <FileText size={36} />
@@ -677,11 +680,11 @@ const ElectionApp1 = () => {
                         <td className="px-6 py-4">
                           <span className="inline-flex items-center gap-1 px-3 py-1 bg-green-100 text-green-800 rounded-full text-xs font-bold">
                             <FileText size={12} />
-                            {submission.files.length}
+                            {/* {submission.files.length} */}0
                           </span>
                         </td>
                         <td className="px-6 py-4 text-sm text-gray-600">
-                          {submission.timestamp}
+                          {/* {submission.timestamp} */}
                         </td>
                       </tr>
                     ))}
